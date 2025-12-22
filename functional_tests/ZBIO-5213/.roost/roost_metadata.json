@@ -1,0 +1,19 @@
+{
+  "project": {
+    "name": "ZBIO-5213",
+    "created_at": "2025-12-22T10:11:17.278Z",
+    "updated_at": "2025-12-22T10:11:17.278Z"
+  },
+  "files": {
+    "input_files": [
+      {
+        "fileName": "ZBIO-5213.txt",
+        "fileURI": "/var/tmp/Roost/RoostGPT/java-maven-Creditcard/ddda3902-7f9a-41dc-9e67-71b0b6b5773d/functional_tests/ZBIO-5213/ZBIO-5213.txt",
+        "fileSha": "a9f8b5f3b8"
+      }
+    ]
+  },
+  "api_files": {
+    "input_files": []
+  }
+}
